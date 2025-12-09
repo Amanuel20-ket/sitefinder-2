@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art & Design — Site Finder</title>
+  <meta name="description" content="Curated art and design websites.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menu-btn" aria-label="Toggle menu">☰</button>
+    <button id="back-btn" aria-label="Go back">← Back</button>
+    <div class="topbar-title">🌐 Site Finder</div>
+  </header>
+
+    <h1>Art & Design Websites</h1>
+    <section class="site-section">
+      <h2>Galleries & Inspiration</h2>
+      <div class="site-row">
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/behance.net?size=200" alt="Behance logo">
+            <div class="site-card-content"><h3>Behance</h3><p>Creative portfolios and design showcases.</p></div>
+            <div class="site-card-action"><a href="https://www.behance.net" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/dribbble.com?size=200" alt="Dribbble logo">
+            <div class="site-card-content"><h3>Dribbble</h3><p>Design inspiration and community for creatives.</p></div>
+            <div class="site-card-action"><a href="https://dribbble.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/deviantart.com?size=200" alt="DeviantArt logo">
+            <div class="site-card-content"><h3>DeviantArt</h3><p>Artist community for illustration and digital art.</p></div>
+            <div class="site-card-action"><a href="https://www.deviantart.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/artstation.com?size=200" alt="ArtStation logo">
+            <div class="site-card-content"><h3>ArtStation</h3><p>Portfolio platform for game, film and concept artists.</p></div>
+            <div class="site-card-action"><a href="https://www.artstation.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/designboom.com?size=200" alt="DesignBoom logo">
+            <div class="site-card-content"><h3>DesignBoom</h3><p>Architecture, design and visual culture magazine.</p></div>
+            <div class="site-card-action"><a href="https://www.designboom.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/creativebloq.com?size=200" alt="CreativeBloq logo">
+            <div class="site-card-content"><h3>Creative Bloq</h3><p>Design news, tutorials and resources.</p></div>
+            <div class="site-card-action"><a href="https://www.creativebloq.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/etsy.com?size=200" alt="Etsy logo">
+            <div class="site-card-content"><h3>Etsy</h3><p>Marketplace for handcrafted and creative goods.</p></div>
+            <div class="site-card-action"><a href="https://www.etsy.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/pinterest.com?size=200" alt="Pinterest logo">
+            <div class="site-card-content"><h3>Pinterest</h3><p>Visual inspiration and ideas.</p></div>
+            <div class="site-card-action"><a href="https://www.pinterest.com" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+        <div class="site-card">
+          <div class="site-card-container">
+            <img class="site-logo" loading="lazy" src="https://logo.clearbit.com/moma.org?size=200" alt="MoMA logo">
+            <div class="site-card-content"><h3>MoMA</h3><p>Museum of Modern Art.</p></div>
+            <div class="site-card-action"><a href="https://www.moma.org" target="_blank" rel="noopener">Visit</a></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <div class="ad-slot">Advertisement — your ad will display here</div>
+  </div>
+
+  <script>
+    (function(){
+      var backBtn = document.getElementById('back-btn');
+      if(backBtn){
+        backBtn.addEventListener('click', function(){
+          if(window.history && window.history.length > 1){ window.history.back(); } else { window.location.href = 'index.html'; }
+        });
+      }
+    })();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
